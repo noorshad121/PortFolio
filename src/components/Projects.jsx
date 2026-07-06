@@ -14,21 +14,21 @@ const projects = [
   },
   {
     id: 2,
-    title: "Employee Management",
+    title: "Task Management System",
     image: "https://picsum.photos/600/400?random=2",
     description:
-      "A full-stack employee management system with CRUD operations, JWT authentication, and dashboard.",
-    technologies: ["React", "Tailwind", "Express", "MongoDB"],
+      "A full-stack task management system with CRUD operations, JWT authentication, and dashboard.",
+    technologies: ["React", "Tailwind", "Express", "MongoDB", "Express","Node","jwt"],
     github: "https://github.com/noorshad121/Task_Management_System_Frontend",
     live: "https://task-management-system-frontend-psi.vercel.app/login",
   },
   {
     id: 3,
-    title: "Hotel Booking Website",
+    title: "Food DDelivery Application",
     image: "https://picsum.photos/600/400?random=3",
     description:
-      "Food ordering application with user authentication, menu browsing, and order management.",
-    technologies: ["React", "API", "Tailwind"],
+      "A food delivery application with user authentication, menu browsing, and order management.",
+    technologies: ["React", "Tailwind", "Express", "MongoDB", "Express","Node","jwt"],
     github: "https://github.com/noorshad121/food_delivery_application",
     live: "https://example-hotel.vercel.app",
   },
