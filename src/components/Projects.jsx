@@ -8,7 +8,7 @@ const projects = [
     image: "https://picsum.photos/600/400?random=1",
     description:
       "A responsive e-commerce platform with authentication, shopping cart, product filtering, and secure checkout.",
-    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    technologies: ["React", "Tailwind", "Express", "MongoDB", "Express","Node","jwt"],
     github: "https://github.com/noorshad121/Ecom-FBN-Frontend-Users",
     live: "https://ecom-fbn-frontend-users.vercel.app/",
   },
@@ -24,7 +24,7 @@ const projects = [
   },
   {
     id: 3,
-    title: "Food DDelivery Application",
+    title: "Food Delivery Application",
     image: "https://picsum.photos/600/400?random=3",
     description:
       "A food delivery application with user authentication, menu browsing, and order management.",
